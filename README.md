@@ -8,6 +8,12 @@ The instruments do not speak SCPI. They use the Hantek/Tekway USB protocol. The 
 
 The UI follows the browser language: German when the preferred language starts with `de`, otherwise English.
 
+## Live demo
+
+[https://celpear.github.io/RemoteOsziCraft/](https://celpear.github.io/RemoteOsziCraft/)
+
+Open the demo in Chrome, Edge, or Opera. Plug in the oscilloscope, click **Choose device**, and allow it in the browser dialog. WebUSB needs HTTPS or localhost.
+
 ## Supported devices
 
 The USB ID `049f:505a` and the same vendor protocol are what matter. Other series with a different USB ID are not supported.
@@ -74,7 +80,7 @@ Then open [http://127.0.0.1:4173](http://127.0.0.1:4173).
 
 Opening `frontend/dist/index.html` directly as a `file://` URL will not work. WebUSB needs localhost or HTTPS.
 
-For GitHub Pages, publish the contents of `frontend/dist`.
+GitHub Pages publishes the live demo from this repository: [https://celpear.github.io/RemoteOsziCraft/](https://celpear.github.io/RemoteOsziCraft/).
 
 ## Headless API
 
